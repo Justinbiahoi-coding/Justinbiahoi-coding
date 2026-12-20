@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Bùi Văn Thiện 👋</h1>
+<h1 align="center">Hi, I'm Bùi Văn Thiên 👋</h1>
 
 <h3 align="center">CS Student @ HCMUS · Building in Applied AI & Agentic Systems</h3>
 
