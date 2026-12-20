@@ -64,9 +64,3 @@
 <p>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Justinbiahoi-coding&hide_border=true" />
 </p>
-
-### LeetCode
-
-<p>
-  <img src="https://leetcard.jacoblin.cool/Justinbiahoi-coding?theme=light&font=Karla&ext=heatmap" />
-</p>
